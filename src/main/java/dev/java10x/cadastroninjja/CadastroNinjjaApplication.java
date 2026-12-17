@@ -1,4 +1,4 @@
-package dev.java10x.cadastroninjja.Ninja.Controller.Services;
+package dev.java10x.cadastroninjja;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
